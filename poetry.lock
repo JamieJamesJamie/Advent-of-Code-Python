@@ -2,13 +2,13 @@
 
 [[package]]
 name = "advent-of-code-data"
-version = "2.2.0"
+version = "2.2.1"
 description = "Get your puzzle data with a single import"
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "advent_of_code_data-2.2.0-py3-none-any.whl", hash = "sha256:01c2e7ad422deeb112f8efa2bfe4c4473b2645d429235b8b317fe4c12677119d"},
-    {file = "advent_of_code_data-2.2.0.tar.gz", hash = "sha256:5116fec76f849671ff504a3c45f5b4e12b7a348527267abecefb9d35b954150c"},
+    {file = "advent_of_code_data-2.2.1-py3-none-any.whl", hash = "sha256:129659992c4befeb3a48095aaacf0bf852be18b1eb5096f5319e353bbde75c5d"},
+    {file = "advent_of_code_data-2.2.1.tar.gz", hash = "sha256:8e1b1139bc38be04496ed0c5e528da7d5b0f5c44b627990547baa242eb000f49"},
 ]
 
 [package.dependencies]
@@ -1954,4 +1954,4 @@ python-discovery = ">=1.6.1"
 [metadata]
 lock-version = "2.0"
 python-versions = "3.13.18"
-content-hash = "ffe33de58c214df27c254beb837328a70ab98f3ccbf4ca2f72dae93c6a98792d"
+content-hash = "41894ec1e402245743e444af0ddc7a5af5dd0db86fc261e6652c6165ca06e2d4"
