@@ -48,13 +48,13 @@ files = [
 
 [[package]]
 name = "aocd-example-parser"
-version = "2026.12.9"
+version = "2026.12.10"
 description = "Implementation of example parser plugins for advent-of-code-data"
 optional = false
 python-versions = ">=3.9"
 files = [
-    {file = "aocd_example_parser-2026.12.9-py3-none-any.whl", hash = "sha256:a772b3cf141da05523f01bfccc7c930a4c93db5211e10f5224df9102f2a4723e"},
-    {file = "aocd_example_parser-2026.12.9.tar.gz", hash = "sha256:32c6f37dfb7472d9564a018c274d8cf94fcc017c2d385652dd3040b959322a25"},
+    {file = "aocd_example_parser-2026.12.10-py3-none-any.whl", hash = "sha256:c0f3f29d601af6ca6d21153691ad3aaa7311b240c8467785cdcdb28a3e881ec9"},
+    {file = "aocd_example_parser-2026.12.10.tar.gz", hash = "sha256:ea7e821654f387501e088d36354d6742f480428fec225cf954f1e5aa1bad7f99"},
 ]
 
 [[package]]
@@ -560,13 +560,13 @@ test = ["pytest"]
 
 [[package]]
 name = "filelock"
-version = "4.4.1"
+version = "4.4.2"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 files = [
-    {file = "filelock-4.4.1-py3-none-any.whl", hash = "sha256:ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97"},
-    {file = "filelock-4.4.1.tar.gz", hash = "sha256:d56f9fd017c8ca443c70e44615f6c7f02d7396d302520ea9f8af01ce646fc28b"},
+    {file = "filelock-4.4.2-py3-none-any.whl", hash = "sha256:6387bd4d45630542a034e393a66e014c9b65a31c5f384b8bdbe383084d9ff55d"},
+    {file = "filelock-4.4.2.tar.gz", hash = "sha256:e7b6e583ddc6ed5c6989122d4d01ce7b3f7a7fbcf1399397cb6a35b0bec849ce"},
 ]
 
 [[package]]
@@ -1935,13 +1935,13 @@ zstd = ["backports-zstd (>=1.0.0)"]
 
 [[package]]
 name = "virtualenv"
-version = "21.17.0"
+version = "21.17.2"
 description = "Virtual Python Environment builder"
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "virtualenv-21.17.0-py3-none-any.whl", hash = "sha256:3556e39823d66ebc10ee1bb9e946613b4cec6d0ebc9ee1faa094c266cdeb0143"},
-    {file = "virtualenv-21.17.0.tar.gz", hash = "sha256:8d3bca9909065800ebca3eb222c9dbebef2ab01d9512c18c0a995957e827d144"},
+    {file = "virtualenv-21.17.2-py3-none-any.whl", hash = "sha256:46493914561ad7a720c18c34f0180718ce8ad6cec8b52919f4097380cb9af6bf"},
+    {file = "virtualenv-21.17.2.tar.gz", hash = "sha256:705728cafe7709f4bf40c59fe5d59d30e7c8defc546ae04a331b8a5222979c6b"},
 ]
 
 [package.dependencies]
