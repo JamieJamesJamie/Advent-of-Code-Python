@@ -7,9 +7,9 @@ advent-of-code-ocr==1.1.0 ; python_full_version == "3.13.18" \
 anytree==2.13.0 ; python_full_version == "3.13.18" \
     --hash=sha256:4cbcf10df36b1f1cba131b7e487ff3edafc9d6e932a3c70071b5b768bab901ff \
     --hash=sha256:c9d3aa6825fdd06af7ebb05b4ef291d2db63e62bb1f9b7d9b71354be9d362714
-aocd-example-parser==2026.12.10 ; python_full_version == "3.13.18" \
-    --hash=sha256:c0f3f29d601af6ca6d21153691ad3aaa7311b240c8467785cdcdb28a3e881ec9 \
-    --hash=sha256:ea7e821654f387501e088d36354d6742f480428fec225cf954f1e5aa1bad7f99
+aocd-example-parser==2026.12.11 ; python_full_version == "3.13.18" \
+    --hash=sha256:115d6b97261ae4fc4318fcc73f964916714c7c6c375e7d718f30732a0dd4a9d8 \
+    --hash=sha256:9fac09257313a21bc6263deccaa27985436568f9a696fe05c127102ec51f4c8f
 ast-serialize==0.13.1 ; python_full_version == "3.13.18" \
     --hash=sha256:02686b281ec9b8e9614f6f0db27e12e4cac515f336c5d05b678bc9eb73ff2af5 \
     --hash=sha256:032b09d86c785c3984e975378b7861f2a68ac44e22ba7b07b93a536b2524eeb8 \
@@ -336,18 +336,18 @@ cycler==0.12.1 ; python_full_version == "3.13.18" \
 dill==0.4.1 ; python_full_version == "3.13.18" \
     --hash=sha256:1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d \
     --hash=sha256:423092df4182177d4d8ba8290c8a5b640c66ab35ec7da59ccfa00f6fa3eea5fa
-distlib==0.4.4 ; python_full_version == "3.13.18" \
-    --hash=sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d \
-    --hash=sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638
+distlib==0.4.5 ; python_full_version == "3.13.18" \
+    --hash=sha256:0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020 \
+    --hash=sha256:5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61
 docformatter==1.7.7 ; python_full_version == "3.13.18" \
     --hash=sha256:7af49f8a46346a77858f6651f431b882c503c2f4442c8b4524b920c863277834 \
     --hash=sha256:ea0e1e8867e5af468dfc3f9e947b92230a55be9ec17cd1609556387bffac7978
 docstring-parser==0.18.0 ; python_full_version == "3.13.18" \
     --hash=sha256:292510982205c12b1248696f44959db3cdd1740237a968ea1e2e7a900eeb2015 \
     --hash=sha256:b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b
-filelock==4.4.2 ; python_full_version == "3.13.18" \
-    --hash=sha256:6387bd4d45630542a034e393a66e014c9b65a31c5f384b8bdbe383084d9ff55d \
-    --hash=sha256:e7b6e583ddc6ed5c6989122d4d01ce7b3f7a7fbcf1399397cb6a35b0bec849ce
+filelock==4.5.1 ; python_full_version == "3.13.18" \
+    --hash=sha256:12898bdcbcf55f9e8aaca891edb9d8005cec14e6526e5f8e76d35046e168d405 \
+    --hash=sha256:45cc800b5371a30a688357e39462584ea36dfacc1409aa6e9fc384de395922aa
 fonttools==4.69.1 ; python_full_version == "3.13.18" \
     --hash=sha256:017ef6361db599dd1f16c6508cc929607d690abdb66824997582819a21457b9d \
     --hash=sha256:02f39e7bafb18cdf77aa918501d8176c7abb085cf5caa8c6700daf37f80405a3 \
@@ -1222,6 +1222,6 @@ untokenize==0.1.1 ; python_full_version == "3.13.18" \
 urllib3==2.8.0 ; python_full_version == "3.13.18" \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
     --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
-virtualenv==21.17.2 ; python_full_version == "3.13.18" \
-    --hash=sha256:46493914561ad7a720c18c34f0180718ce8ad6cec8b52919f4097380cb9af6bf \
-    --hash=sha256:705728cafe7709f4bf40c59fe5d59d30e7c8defc546ae04a331b8a5222979c6b
+virtualenv==21.17.4 ; python_full_version == "3.13.18" \
+    --hash=sha256:85c4373f108e9bca4e7e4f4e02de9fc1cf03aedfbc848c5b741a59914451c6a6 \
+    --hash=sha256:f9891fc1c2ffb9d4170457de0abebb40f3868359c172c5cea486a60e878a1f29
