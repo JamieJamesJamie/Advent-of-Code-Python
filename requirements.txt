@@ -7,9 +7,9 @@ advent-of-code-ocr==1.1.0 ; python_full_version == "3.13.18" \
 anytree==2.13.0 ; python_full_version == "3.13.18" \
     --hash=sha256:4cbcf10df36b1f1cba131b7e487ff3edafc9d6e932a3c70071b5b768bab901ff \
     --hash=sha256:c9d3aa6825fdd06af7ebb05b4ef291d2db63e62bb1f9b7d9b71354be9d362714
-aocd-example-parser==2026.12.10 ; python_full_version == "3.13.18" \
-    --hash=sha256:c0f3f29d601af6ca6d21153691ad3aaa7311b240c8467785cdcdb28a3e881ec9 \
-    --hash=sha256:ea7e821654f387501e088d36354d6742f480428fec225cf954f1e5aa1bad7f99
+aocd-example-parser==2026.12.11 ; python_full_version == "3.13.18" \
+    --hash=sha256:115d6b97261ae4fc4318fcc73f964916714c7c6c375e7d718f30732a0dd4a9d8 \
+    --hash=sha256:9fac09257313a21bc6263deccaa27985436568f9a696fe05c127102ec51f4c8f
 beautifulsoup4==4.15.0 ; python_full_version == "3.13.18" \
     --hash=sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7 \
     --hash=sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
