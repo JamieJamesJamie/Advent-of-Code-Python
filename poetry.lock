@@ -1541,17 +1541,17 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pylint"
-version = "4.2.0"
+version = "4.2.1"
 description = "python code static checker"
 optional = false
 python-versions = ">=3.11.0"
 files = [
-    {file = "pylint-4.2.0-py3-none-any.whl", hash = "sha256:a27a8965acb8192949c409a144dec02b59d33c274f9637be8aa0f01bc8a6aed5"},
-    {file = "pylint-4.2.0.tar.gz", hash = "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"},
+    {file = "pylint-4.2.1-py3-none-any.whl", hash = "sha256:fe86f1ba4647f6b43bd541f19029c2d3cf0ee96104eff96949dc46626c5da983"},
+    {file = "pylint-4.2.1.tar.gz", hash = "sha256:a3ef6a6e0d8028dcc89ca7226e4e52dafd3d1c9fd713142be9e8aeaa1e54bd0f"},
 ]
 
 [package.dependencies]
-astroid = ">=4.4.1,<=4.5"
+astroid = ">=4.4.2,<=4.5"
 colorama = {version = ">=0.4.5", markers = "sys_platform == \"win32\""}
 dill = {version = ">=0.3.7", markers = "python_version >= \"3.12\""}
 isort = ">=5,<5.13 || >5.13,<10"
@@ -1954,4 +1954,4 @@ python-discovery = ">=1.9.2"
 [metadata]
 lock-version = "2.0"
 python-versions = "3.13.18"
-content-hash = "e57b078d9d641648de5ef7d5d8fc2a439dc1a09adbd7c9a5a3b67955d187e39d"
+content-hash = "2ec2767b112af7a47cfe0f134da1723c3ce3aafceda6a73ae8f222dbb8c04562"
